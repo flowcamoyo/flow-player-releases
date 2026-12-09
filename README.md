@@ -28,6 +28,22 @@ Flow Player объединяет вашу музыку и любимые сер�
 - **Настройка звучания** — эквалайзер, готовые пресеты и режим Slowed + Reverb.
 - **Персональный интерфейс** — несколько тем, включая тёмную OLED-тему.
 
+## Интерфейс
+
+<table>
+  <tr>
+    <td align="center"><strong>Главный экран</strong><br><img src="assets/home.png" alt="Главный экран Flow Player" width="480"></td>
+    <td align="center"><strong>Моя волна</strong><br><img src="assets/wave.png" alt="Персональная музыкальная волна" width="480"></td>
+  </tr>
+  <tr>
+    <td align="center"><strongПоиск музыки</strong><br><img src="assets/search.png" alt="Поиск треков и исполнителей" width="480"></td>
+    <td align="center"><strongНастройки звука и темы</strong><br><img src="assets/settings.png" alt="Настройки оформления, скорости и эквалайзера" width="480"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><strongПодключение аккаунтов</strong><br><img src="assets/auth.png" alt="Подключение музыкальных аккаунтов" width="640"></td>
+  </tr>
+</table>
+
 ## Установка
 
 1. Скачайте [Flow Player Setup 1.0.0](https://github.com/prodazakka5-dotcom/flow-player-releases/releases/latest/download/Flow-Player-Setup-1.0.0.exe) из раздела [Releases](https://github.com/prodazakka5-dotcom/flow-player-releases/releases).
